@@ -18,7 +18,7 @@ Base URL: `/api/auth`
 {
   "username": "testuser",
   "password": "1234",
-  "role": "user"  // 또는 "employee"
+  "role": "user" : "employee"
 }
 ```
 
